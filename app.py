@@ -260,7 +260,7 @@ st.set_page_config(page_title="LLM 배구 전술 게임", page_icon="🏐", layo
 init_state()
 
 st.title("🏐 LLM 기반 배구 전술 게임")
-st.caption("플레이어 조작 대신 감독의 전술 문장으로 5개의 클러치 상황을 푸는 간단한 뼈대입니다.")
+st.caption("플레이어 조작 대신 감독의 전술 문장으로 5개의 클러치 상황을 푸는 간단한 배구판 FM 게임입니다.")
 
 try:
     get_openai_client()
