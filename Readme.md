@@ -20,13 +20,14 @@
 입력한 값에 따라 득점 판정 후 피드백도 함께 주어집니다.
 
 무운을 빕니다.
-![첫번째 화면](./img/first_screen.png)
+![첫번째 화면](./img/screen_1.png)
 첫 스크린 화면
-![두번째 화면](./img/second_screen.png)
+![두번째 화면](./img/screen_2.png)
 상황 생성 전
-![세번째 화면](./img/third_screen.png)
+![세번째 화면](./img/screen_3.png)
 상황 생성 후
-
+![네번째 화면](./img/screen_4.png)
+상황 결과
 
 ### 실행 방법
 
