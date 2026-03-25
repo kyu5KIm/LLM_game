@@ -235,7 +235,41 @@ def render_lane_board(situation: SituationResponse) -> None:
     available_text = ", ".join(LANE_LABELS[lane] for lane in situation.available_lanes)
     st.info(f"이번 턴 주요 전개 가능 코스: {available_text}")
 
+def set_background():
+    bg_path = BASE_DIR / "img" / "background.webp"
 
+    # 파일을 base64로 인코딩
+    import base64
+    with open(bg_path, "rb") as f:
+        encoded = base64.b64encode(f.read()).decode()
+
+    st.markdown(
+        f"""
+        <style>
+        .stApp {{
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url("data:image/webp;base64,{encoded}");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }}
+
+        /* 텍스트 가독성 개선 */
+        .stApp, .stMarkdown, .stText {{
+            color: white;
+        }}
+
+        /* 카드/컨테이너 배경 살짝 투명 */
+        .block-container {{
+            background-color: rgba(0, 0, 0, 0.3);
+            padding: 1.5rem;
+            border-radius: 12px;
+        }}
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+set_background()
 def render_history() -> None:
     st.markdown("### 전술 기록")
     history = st.session_state["history"]
